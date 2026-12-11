@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 10
+    },
+    "auditLog": "C:\\Users\\USER\\Documents\\ESPE7\\AplicacionesDistribuidas\\Parcial2\\GonzalezJilmar_Laboratorio2\\logs\\.15479b3081e3fdb7e77cd95968680c4bdc61ff1b-audit.json",
+    "files": [
+        {
+            "date": 1796520487741,
+            "name": "C:\\Users\\USER\\Documents\\ESPE7\\AplicacionesDistribuidas\\Parcial2\\GonzalezJilmar_Laboratorio2\\logs\\application-2026-12-05.log",
+            "hash": "db803698e3fd9d9b6ba6a3691e8ed40becaf8da9f6c955e47a8e8158fc465484"
+        },
+        {
+            "date": 1796928594997,
+            "name": "C:\\Users\\USER\\Documents\\ESPE7\\AplicacionesDistribuidas\\Parcial2\\GonzalezJilmar_Laboratorio2\\logs\\application-2026-12-10.log",
+            "hash": "9bc9f2fc8a78e8cb2059f45a9589bb988209fc12c79ddb923b1258c5dc45c3bc"
+        }
+    ],
+    "hashType": "sha256"
+}
